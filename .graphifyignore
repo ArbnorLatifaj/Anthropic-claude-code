@@ -1,0 +1,3 @@
+# Keep the knowledge graph about the website, not the Claude setup files
+.claude/
+CLAUDE.md
